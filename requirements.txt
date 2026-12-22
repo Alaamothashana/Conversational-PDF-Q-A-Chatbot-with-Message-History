@@ -22,4 +22,3 @@ tiktoken
 PyPDF2
 gradio
 langchain-openai
-langchain-classic
