@@ -16,8 +16,15 @@ from langchain_openai import OpenAIEmbeddings
 
 load_dotenv()
 
-st.secrets['OPENAI_API_KEY']
-st.secrets['GROQ_API_KEY']
+OPENAI_API_KEY = st.secrets.get(
+    "OPENAI_API_KEY",
+    os.getenv("OPENAI_API_KEY")
+)
+
+GROQ_API_KEY = st.secrets.get(
+    "GROQ_API_KEY",
+    os.getenv("GROQ_API_KEY")
+)
 
 
 st.title("Conversation RAG with PDF+ Message History GROQ")
